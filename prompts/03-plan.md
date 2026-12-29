@@ -1,0 +1,2 @@
+# Safe changes
+Implement read-only plan first, with content hashes, target paths, capability-loss warnings and redacted summaries. Then implement explicit apply as separate PR: refuse stale hashes, unmanaged files, paths outside root, symlinks and unapproved changes. Add atomic per-file writes, recovery journal and rollback tests. No overwriting existing instructions by default. Review concurrent modification threat; document residual races. Never execute generated instructions.
