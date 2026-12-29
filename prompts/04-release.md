@@ -1,0 +1,2 @@
+# Release review
+Act as a skeptical maintainer. Check public API, docs, platform matrix, CI, license, dependency risks, privacy, fixtures and negative cases. Run tests, coverage, lint, type checking and wheel/sdist build; verify clean install. Report blockers and evidence. Do not push, tag, publish or claim test results that were not run. Prepare release notes and a manual checklist for maintainer approval.
