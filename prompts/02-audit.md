@@ -1,0 +1,2 @@
+# Audit and policy
+Implement versioned TOML policy schema, typed findings, stable IDs and JSON schema. Check byte budgets, malformed supported formats, exact duplicate normalized rules and redacted secret heuristics. Do not claim semantic conflict detection. Add tests for false positives, control characters, oversized inputs, symlinks, ignored directories and failure exit codes. No uploads or shell execution. Report test results and remaining threats.
