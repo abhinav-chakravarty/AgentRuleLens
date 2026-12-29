@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentrulelens"
+version = "0.2.0"
+description = "Local-first audit CLI for AI coding agent instructions"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+agentrulelens = "agentrulelens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
