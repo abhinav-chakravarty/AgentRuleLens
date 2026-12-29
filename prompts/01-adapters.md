@@ -1,0 +1,2 @@
+# Discovery and adapters
+Implement one small PR: typed adapter protocol and registry, preserving current CLI contract. Add fixture-based discovery for Codex, Copilot, Claude, Gemini, Cursor and OpenCode. Verify official docs and record version/source for each supported capability. Mark Ollama as runtime only. Add deterministic ordering, negative cases, encoding and traversal bounds. Do not infer actual precedence from filenames. Run tests, lint and type check; list limitations.
